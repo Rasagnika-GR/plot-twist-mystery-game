@@ -1,11 +1,3 @@
-/* =========================================================
-   PLOT TWIST — CASE 014 DATA  ("The Midnight Archive")
-   Everything the game needs to know about this case lives
-   here, so a new case can be added by writing a new data
-   file instead of changing the game code.
-   (This file contains the solution: it is a spoiler.)
-========================================================= */
-
 window.CASE_014 = {
 
     id: "case014",
