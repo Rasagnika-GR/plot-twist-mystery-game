@@ -1,16 +1,3 @@
-/* =========================================================
-   PLOT TWIST — GAME LOGIC
-   Reads the case from window.CASE_014 (case-data.js).
-   Sections:
-     1. State and saving
-     2. Time helpers
-     3. Evidence locker and document viewer
-     4. Progress tracker
-     5. Timeline puzzle (clocks, then event order)
-     6. Accusation system (6 suspects, 2 attempts)
-     7. Start-up
-========================================================= */
-
 (function () {
     "use strict";
 
