@@ -4,7 +4,7 @@
 
 ## Live Demo
 
-Coming soon — the website will be published using GitHub Pages.
+[Play Plot Twist — Enter the Mystery](https://rasagnika-gr.github.io/plot-twist-mystery-game/)
 
 ## About the Project
 
@@ -12,9 +12,9 @@ Coming soon — the website will be published using GitHub Pages.
 
 ### Case File 014: The Midnight Archive
 
-At 11:47 PM, the archive's final recording vanished without a trace. Six suspects had access to the archive. As the investigator, you must examine the evidence, identify which clocks can be trusted, reconstruct the sequence of events and make a formal accusation.
+At 11:47 PM, the archive's final recording vanished without a trace. Six people are under suspicion, but only three have authorised access to the Restricted Wing. As the investigator, you must examine nine evidence documents, identify which clocks can be trusted, reconstruct the sequence of events and make a formal accusation.
 
-You have only **two attempts** to solve the case.
+You have only two attempts to solve the case.
 
 ## How to Play
 
